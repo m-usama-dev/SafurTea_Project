@@ -31,11 +31,19 @@
 }
 
 .faq-item {
-  margin-bottom: 14px;
+  margin-bottom: 10px;
   padding: 0 24px;
   border: 1px solid #e7dcc9;
   border-radius: 12px;
   background: #fffdf8;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.faq-item:hover,
+.faq-item[open] {
+  border-color: var(--gold);
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(59, 18, 18, 0.08);
 }
 
 .faq-item summary {
@@ -46,6 +54,17 @@
   font-weight: 600;
   cursor: pointer;
   list-style: none;
+  transition: color 0.2s ease;
+}
+
+.faq-item summary:focus-visible {
+  border-radius: 4px;
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.faq-item[open] summary {
+  color: var(--maroon);
 }
 
 .faq-item summary::-webkit-details-marker {
@@ -64,6 +83,7 @@
 
 .faq-item[open] summary::after {
   content: "−";
+  color: var(--maroon);
 }
 
 .faq-item p,
