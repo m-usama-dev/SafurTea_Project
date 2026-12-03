@@ -1,6 +1,6 @@
 .privacy-page {
   min-height: 100vh;
-  padding: 116px 24px 72px;
+  padding: 156px 24px 72px;
   background: #fff2df;
 }
 
@@ -23,7 +23,7 @@
 
 .privacy-updated {
   margin-bottom: 34px;
-  color: #a45b48;
+  color: #df0d11;
   font-size: 12px;
   text-align: right;
 }
