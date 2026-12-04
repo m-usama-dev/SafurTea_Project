@@ -81,7 +81,9 @@
   padding: 36px 26px;
   text-align: center;
   box-shadow: 0 6px 24px rgba(92, 27, 27, 0.06);
-  transition: transform 0.25s, box-shadow 0.25s;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
 }
 .career-value-card:hover {
   transform: translateY(-6px);
@@ -133,7 +135,10 @@
   border-radius: 16px;
   padding: 32px 34px;
   box-shadow: 0 6px 24px rgba(92, 27, 27, 0.05);
-  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s,
+    border-color 0.25s;
 }
 .career-job-card:hover {
   transform: translateY(-4px);
@@ -229,7 +234,9 @@
   font-weight: 600;
   font-size: 13px;
   letter-spacing: 0.5px;
-  transition: transform 0.25s, box-shadow 0.25s;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
 }
 .career-job-apply:hover {
   transform: translateY(-2px);
@@ -395,7 +402,6 @@
   margin: 0 auto 50px;
 }
 .career-filter-cards {
-
   max-width: 940px;
   margin: 0 auto;
   display: grid;
@@ -410,7 +416,10 @@
   border-radius: 16px;
   padding: 22px 20px;
   box-shadow: 0 6px 24px rgba(92, 27, 27, 0.05);
-  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s,
+    border-color 0.25s;
 }
 .career-filter-cards .career-job-card:hover {
   transform: translateY(-5px);
@@ -438,8 +447,14 @@
   animation: careerCardIn 0.35s ease both;
 }
 @keyframes careerCardIn {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 .career-filter-empty {
   grid-column: 1 / -1;
@@ -449,6 +464,13 @@
   font-weight: 300;
   padding: 30px 0;
   display: none;
+}
+.career-job-apply-disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  border: 0;
+  background: #a99e9e;
+  pointer-events: none;
 }
 .career-closed-message {
   grid-column: 1 / -1;
@@ -518,7 +540,9 @@
   padding: 24px;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
   z-index: 1000;
 }
 .job-modal-overlay.show {
@@ -554,7 +578,9 @@
   font-size: 22px;
   line-height: 1;
   cursor: pointer;
-  transition: background 0.25s, transform 0.25s;
+  transition:
+    background 0.25s,
+    transform 0.25s;
 }
 .job-modal-close:hover {
   background: var(--gold);

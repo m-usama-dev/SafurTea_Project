@@ -391,7 +391,6 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   setupJobModal('dsrDetailsBtn', 'jobModal', 'jobModalClose');
-  setupJobModal('zsmDetailsBtn', 'zsmJobModal', 'zsmJobModalClose');
 
   /* ---------- Gallery lightbox ---------- */
   var galleryLightbox = document.getElementById('galleryLightbox');
